@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="910" viewBox="0 0 800 910" role="img" aria-labelledby="t d">
-  <title id="t">Phước An (Pan): Backend &amp; Web Developer</title>
-  <desc id="d">About: I'm Phước An, though most people simply call me Pan. I previously studied Information Technology at UTH. I design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Gemini API. Languages: Vietnamese, English.</desc>
+  <title id="t">Phước An (Pan): AI-native backend and web developer</title>
+  <desc id="d">About: I'm Phước An, though most people simply call me Pan. My background is in Information Technology at UTH. I design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Codex, Antigravity. Languages: Vietnamese, English.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f5f5f7; }
     .name { font-size: 156px; font-weight: 600; letter-spacing: -6px; }
@@ -31,7 +31,7 @@
 
     <text class="name" x="400" y="188" text-anchor="middle">Phước An</text>
 
-    <text class="role" x="400" y="276" text-anchor="middle">Backend and web developer</text>
+    <text class="role" x="400" y="276" text-anchor="middle">AI-native backend and web developer</text>
     <g text-anchor="middle">
       <text class="body muted" x="400" y="330">Most people simply call me Pan. I design backend</text>
       <text class="body muted" x="400" y="366">services and APIs, the infrastructure they run</text>
@@ -42,7 +42,7 @@
     <text class="body muted" x="60" y="488">Backend</text><text class="value" x="250" y="488">Python, FastAPI, PostgreSQL</text>
     <text class="body muted" x="60" y="554">Frontend</text><text class="value" x="250" y="554">TypeScript, React, Flutter</text>
     <text class="body muted" x="60" y="620">Tools</text><text class="value" x="250" y="620">Git, Docker, Linux</text>
-    <text class="body muted" x="60" y="686">AI</text><text class="value" x="250" y="686">Claude Code, Gemini API</text>
+    <text class="body muted" x="60" y="686">AI</text><text class="value" x="250" y="686">Claude Code, Codex, Antigravity</text>
     <text class="body muted" x="60" y="752">Languages</text><text class="value" x="250" y="752">Vietnamese, English</text>
 
     <!-- The whole card links to the portfolio; this is the visible target. -->
