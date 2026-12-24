@@ -1,8 +1,8 @@
-<p align="center">
-  <a href="https://katopan625.github.io"><img src="./assets/profile.svg" width="100%" alt="Phước An (Pan): AI-native backend and web developer. About: My background is in Information Technology at UTH. I design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Codex, Antigravity. Languages: Vietnamese, English." /></a>
-</p>
+### Phước An
 
+AI-native backend and web developer.
 
+[katopan625.github.io](https://katopan625.github.io)
 
 <!-- ACTIVITY (hidden): delete this line and the "END ACTIVITY" line to show it again
 <p align="center"><img src="./assets/divider.svg" width="60%" alt="" /></p>
