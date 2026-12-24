@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Phước An (Pan): Backend &amp; Web Developer, IT student at UTH. About: I study Information Technology at UTH, design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Gemini API. Languages: Vietnamese, English." />
+  <a href="https://katopan625.github.io"><img src="./assets/profile.svg" width="100%" alt="Phước An (Pan): Backend &amp; Web Developer, IT student at UTH. About: I study Information Technology at UTH, design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Gemini API. Languages: Vietnamese, English." /></a>
 </p>
 
 
@@ -7,7 +7,7 @@
 <!-- ACTIVITY (hidden): delete this line and the "END ACTIVITY" line to show it again
 <p align="center"><img src="./assets/divider.svg" width="60%" alt="" /></p>
 
-<h3 align="center">IV. &nbsp;Activity</h3>
+<h3 align="center">Activity</h3>
 
 <p align="center">
   <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
@@ -15,11 +15,11 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KatoPan625&hide_border=true&background=0e1726&stroke=2b3a55&ring=c8a96a&fire=c8a96a&currStreakNum=ece4d4&sideNums=ece4d4&currStreakLabel=c8a96a&sideLabels=a3aab8&dates=a3aab8&date_format=j%2Fn%5B%2FY%5D" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=KatoPan625&hide_border=true&background=000000&stroke=333336&ring=2997ff&fire=2997ff&currStreakNum=f5f5f7&sideNums=f5f5f7&currStreakLabel=2997ff&sideLabels=a1a1a6&dates=a1a1a6&date_format=j%2Fn%5B%2FY%5D" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KatoPan625&hide_border=true&bg_color=0e1726&color=ece4d4&title_color=c8a96a&line=c8a96a&point=ece4d4&area=true&area_color=c8a96a&custom_title=Ph%C6%B0%E1%BB%9Bc%20An's%20Contribution%20Graph" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KatoPan625&hide_border=true&bg_color=000000&color=f5f5f7&title_color=2997ff&line=2997ff&point=f5f5f7&area=true&area_color=2997ff&custom_title=Ph%C6%B0%E1%BB%9Bc%20An's%20Contribution%20Graph" alt="Activity graph" />
 </p>
 
 <p align="center">

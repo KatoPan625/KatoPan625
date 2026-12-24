@@ -18,10 +18,10 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # dot colors: navy to gold
+          # dot colors: black to blue
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#c8a96a&color_dots=#161f2e,#3a3424,#6b5a36,#9c8150,#c8a96a
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#2997ff&color_dots=#1c1c1e,#0a3055,#0f5290,#1c74c7,#2997ff
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v5
