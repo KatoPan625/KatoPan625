@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="820" viewBox="0 0 800 820" role="img" aria-labelledby="t d">
   <title id="t">Phước An (Pan): Backend &amp; Web Developer, IT student at UTH</title>
   <desc id="d">About: I'm Phước An, though most people simply call me Pan. I study Information Technology at UTH, design backend services and APIs, the infrastructure they run on, and calm, maintainable web and mobile apps. Toolkit: Backend: Python, FastAPI, PostgreSQL. Frontend: TypeScript, React, Flutter. Tools: Git, Docker, Linux. AI: Claude Code, Gemini API. Languages: Vietnamese, English.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f5f5f7; }
     .name { font-size: 200px; font-weight: 600; letter-spacing: -9px; }
-    .role { font-size: 34px; font-weight: 600; letter-spacing: -.6px; }
-    .body { font-size: 27px; letter-spacing: -.3px; }
+    .role { font-size: 30px; font-weight: 600; letter-spacing: -.6px; }
+    .body { font-size: 26px; letter-spacing: -.3px; }
     .muted { fill: #a1a1a6; }
-    .value { font-size: 30px; font-weight: 600; letter-spacing: -.5px; }
+    .value { font-size: 28px; font-weight: 600; letter-spacing: -.5px; }
     .rule { stroke: #333336; }
     .screen { mix-blend-mode: screen; }
     /* The glass lens glides across the name once, then rests on it. */
@@ -16,7 +16,7 @@
     @media (prefers-reduced-motion: reduce) { .slide { animation: none; } }
   </style>
   <defs>
-    <clipPath id="card"><rect width="1200" height="1010" rx="44"/></clipPath>
+    <clipPath id="card"><rect width="800" height="820" rx="36"/></clipPath>
     <clipPath id="lens"><rect class="slide" x="752" y="84" width="330" height="200" rx="100"/></clipPath>
     <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
@@ -32,9 +32,10 @@
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="1200" height="1010"/>
+    <rect width="800" height="820"/>
 
     <!-- Name, then the same name magnified inside the lens. Red, green and blue differ in size: the fringe of real glass. -->
+    <g transform="translate(-56 0) scale(.76)">
     <text class="name" x="600" y="254" text-anchor="middle">Phước An</text>
     <g clip-path="url(#lens)">
       <rect width="1200" height="400"/>
@@ -46,18 +47,20 @@
       <rect x="752" y="84" width="330" height="200" rx="100" fill="url(#sheen)"/>
       <rect x="753.5" y="85.5" width="327" height="197" rx="98.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
     </g>
-
-    <text class="role" x="600" y="366" text-anchor="middle">Backend and web developer. IT student at UTH.</text>
-    <g text-anchor="middle">
-      <text class="body muted" x="600" y="430">Most people simply call me Pan. I design backend services and APIs,</text>
-      <text class="body muted" x="600" y="468">the infrastructure they run on, and calm, maintainable web and mobile apps.</text>
     </g>
 
-    <path class="rule" d="M100 550H1100M100 626H1100M100 702H1100M100 778H1100M100 854H1100"/>
-    <text class="body muted" x="100" y="598">Backend</text><text class="value" x="400" y="598">Python, FastAPI, PostgreSQL</text>
-    <text class="body muted" x="100" y="674">Frontend</text><text class="value" x="400" y="674">TypeScript, React, Flutter</text>
-    <text class="body muted" x="100" y="750">Tools</text><text class="value" x="400" y="750">Git, Docker, Linux</text>
-    <text class="body muted" x="100" y="826">AI</text><text class="value" x="400" y="826">Claude Code, Gemini API</text>
-    <text class="body muted" x="100" y="902">Languages</text><text class="value" x="400" y="902">Vietnamese, English</text>
+    <text class="role" x="400" y="276" text-anchor="middle">Backend and web developer. IT student at UTH.</text>
+    <g text-anchor="middle">
+      <text class="body muted" x="400" y="330">Most people simply call me Pan. I design backend</text>
+      <text class="body muted" x="400" y="366">services and APIs, the infrastructure they run</text>
+      <text class="body muted" x="400" y="402">on, and calm, maintainable web and mobile apps.</text>
+    </g>
+
+    <path class="rule" d="M60 446H740M60 512H740M60 578H740M60 644H740M60 710H740"/>
+    <text class="body muted" x="60" y="488">Backend</text><text class="value" x="250" y="488">Python, FastAPI, PostgreSQL</text>
+    <text class="body muted" x="60" y="554">Frontend</text><text class="value" x="250" y="554">TypeScript, React, Flutter</text>
+    <text class="body muted" x="60" y="620">Tools</text><text class="value" x="250" y="620">Git, Docker, Linux</text>
+    <text class="body muted" x="60" y="686">AI</text><text class="value" x="250" y="686">Claude Code, Gemini API</text>
+    <text class="body muted" x="60" y="752">Languages</text><text class="value" x="250" y="752">Vietnamese, English</text>
   </g>
 </svg>
