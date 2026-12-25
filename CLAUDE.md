@@ -1,6 +1,6 @@
 # GitHub profile
 
-`README.md` is minimal on purpose: one pixel-art banner (`assets/desk.svg`), the role and portfolio link, and a single quiet line of project links (with live links for DocSheet and Student OS). No badges, stats cards, emoji or mascots. No build step, no tests.
+`README.md` is minimal on purpose: one pixel-art banner (`assets/desk.svg`) that links to the portfolio. The pinned repositories below it already list the projects, so do not repeat them. No badges, stats cards, emoji or mascots. No build step, no tests.
 
 - `assets/desk.svg` is the active banner (`192×96` pixel grid with `shape-rendering="crispEdges"`). GitHub loads it through `<img>`: no scripts, external fonts or external images inside it.
 - Draw lettering in `assets/desk.svg` as pixels/paths (not `<text>`) so Vietnamese diacritics stay exact across systems; keep animations calm and looping.
