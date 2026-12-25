@@ -1,0 +1,709 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 192 96" width="846" height="423" shape-rendering="crispEdges" role="img" aria-labelledby="t d">
+  <title id="t">Phước An (Pan) — AI-native backend and web developer</title>
+  <desc id="d">Pixel art of a cosy developer's desk at night seen from the front: a wide window with a violet dusk city skyline and moon, pixel lettering reading Phước An, a warm desk lamp, a monitor with slowly scrolling code, a keyboard, a steaming cup, and a small potted plant.</desc>
+  <style>
+    .code-scroll {
+    }
+    .steam-a {
+      opacity: 0.52;
+    }
+    .steam-b {
+      opacity: 0.36;
+    }
+    .steam-c {
+      opacity: 0;
+    }
+    .star-1 {
+    }
+    .star-2 {
+    }
+    .star-3 {
+    }
+    .lamp-glow {
+    }
+    .win-blink-1 {
+    }
+    .win-blink-2 {
+    }
+  </style>
+  <defs>
+    <clipPath id="frame-clip">
+      <path d="M1 0H191V1H192V95H191V96H1V95H0V1H1Z"/>
+    </clipPath>
+    <clipPath id="win-clip">
+      <rect x="21" y="9" width="150" height="53"/>
+    </clipPath>
+    <clipPath id="code-clip">
+      <rect x="73" y="46" width="49" height="18"/>
+    </clipPath>
+    <clipPath id="steam-clip">
+      <rect x="136" y="45" width="16" height="18"/>
+    </clipPath>
+    <linearGradient id="name-grad" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="25">
+      <stop offset="0%" stop-color="#fff6cf"/>
+      <stop offset="42%" stop-color="#fff6cf"/>
+      <stop offset="42%" stop-color="#ffe59a"/>
+      <stop offset="75%" stop-color="#ffe59a"/>
+      <stop offset="75%" stop-color="#ffcf70"/>
+      <stop offset="100%" stop-color="#ffcf70"/>
+    </linearGradient>
+
+    <!-- Hand-cut pixel lettering: "Phước An" (x=63..128, y=13..24) -->
+    <g id="name-shape">
+      <!-- P -->
+      <rect x="63" y="14" width="2" height="11"/>
+      <rect x="65" y="14" width="4" height="1"/>
+      <rect x="65" y="15" width="5" height="1"/>
+      <rect x="68" y="16" width="2" height="3"/>
+      <rect x="65" y="19" width="5" height="1"/>
+      <rect x="65" y="20" width="4" height="1"/>
+      <!-- h -->
+      <rect x="72" y="14" width="2" height="11"/>
+      <rect x="74" y="18" width="4" height="1"/>
+      <rect x="74" y="19" width="5" height="1"/>
+      <rect x="77" y="20" width="2" height="5"/>
+      <!-- u + horn (ư) -->
+      <rect x="81" y="18" width="2" height="6"/>
+      <rect x="86" y="18" width="2" height="7"/>
+      <rect x="82" y="23" width="5" height="2"/>
+      <rect x="88" y="16" width="2" height="1"/>
+      <rect x="89" y="17" width="1" height="2"/>
+      <rect x="88" y="19" width="1" height="1"/>
+      <!-- o + horn + acute (ớ) -->
+      <rect x="92" y="18" width="5" height="1"/>
+      <rect x="91" y="19" width="7" height="1"/>
+      <rect x="91" y="20" width="2" height="3"/>
+      <rect x="96" y="20" width="2" height="3"/>
+      <rect x="91" y="23" width="7" height="1"/>
+      <rect x="92" y="24" width="5" height="1"/>
+      <rect x="98" y="16" width="2" height="1"/>
+      <rect x="99" y="17" width="1" height="2"/>
+      <rect x="98" y="19" width="1" height="1"/>
+      <rect x="95" y="13" width="2" height="1"/>
+      <rect x="94" y="14" width="2" height="1"/>
+      <rect x="93" y="15" width="2" height="1"/>
+      <!-- c -->
+      <rect x="102" y="18" width="4" height="1"/>
+      <rect x="101" y="19" width="6" height="1"/>
+      <rect x="101" y="20" width="2" height="3"/>
+      <rect x="101" y="23" width="6" height="1"/>
+      <rect x="102" y="24" width="4" height="1"/>
+      <!-- A -->
+      <rect x="115" y="14" width="3" height="1"/>
+      <rect x="114" y="15" width="5" height="1"/>
+      <rect x="113" y="16" width="2" height="4"/>
+      <rect x="118" y="16" width="2" height="4"/>
+      <rect x="113" y="20" width="7" height="2"/>
+      <rect x="113" y="22" width="2" height="3"/>
+      <rect x="118" y="22" width="2" height="3"/>
+      <!-- n -->
+      <rect x="122" y="18" width="2" height="7"/>
+      <rect x="124" y="18" width="4" height="1"/>
+      <rect x="124" y="19" width="5" height="1"/>
+      <rect x="127" y="20" width="2" height="5"/>
+    </g>
+
+    <!-- 12-line code block (36px loop height, relative x=0..45) -->
+    <g id="code-block">
+      <!-- line 0: comment -->
+      <rect x="0" y="0" width="22" height="1" fill="#6b4c8a"/>
+      <!-- line 1: fn signature -->
+      <rect x="0" y="3" width="7" height="1" fill="#c397ff"/>
+      <rect x="9" y="3" width="14" height="1" fill="#ffd080"/>
+      <rect x="24" y="3" width="11" height="1" fill="#fff3da"/>
+      <!-- line 2 -->
+      <rect x="4" y="6" width="6" height="1" fill="#c397ff"/>
+      <rect x="12" y="6" width="12" height="1" fill="#fff3da"/>
+      <rect x="26" y="6" width="9" height="1" fill="#8ef2d4"/>
+      <!-- line 3 -->
+      <rect x="4" y="9" width="9" height="1" fill="#fff3da"/>
+      <rect x="15" y="9" width="18" height="1" fill="#ffd080"/>
+      <rect x="35" y="9" width="5" height="1" fill="#f694a8"/>
+      <!-- line 4 -->
+      <rect x="4" y="12" width="5" height="1" fill="#c397ff"/>
+      <rect x="11" y="12" width="13" height="1" fill="#8ef2d4"/>
+      <rect x="26" y="12" width="12" height="1" fill="#fff3da"/>
+      <!-- line 5 -->
+      <rect x="8" y="15" width="15" height="1" fill="#ffd080"/>
+      <rect x="25" y="15" width="10" height="1" fill="#fff3da"/>
+      <!-- line 6 -->
+      <rect x="4" y="18" width="8" height="1" fill="#c397ff"/>
+      <rect x="14" y="18" width="16" height="1" fill="#fff3da"/>
+      <!-- line 7: closing + comment -->
+      <rect x="0" y="21" width="3" height="1" fill="#fff3da"/>
+      <rect x="6" y="21" width="14" height="1" fill="#6b4c8a"/>
+      <!-- line 8 -->
+      <rect x="0" y="24" width="8" height="1" fill="#c397ff"/>
+      <rect x="10" y="24" width="11" height="1" fill="#8ef2d4"/>
+      <rect x="23" y="24" width="15" height="1" fill="#ffd080"/>
+      <!-- line 9 -->
+      <rect x="4" y="27" width="10" height="1" fill="#fff3da"/>
+      <rect x="16" y="27" width="7" height="1" fill="#f694a8"/>
+      <rect x="25" y="27" width="13" height="1" fill="#ffd080"/>
+      <!-- line 10 -->
+      <rect x="4" y="30" width="6" height="1" fill="#c397ff"/>
+      <rect x="12" y="30" width="14" height="1" fill="#fff3da"/>
+      <rect x="28" y="30" width="11" height="1" fill="#8ef2d4"/>
+      <!-- line 11 -->
+      <rect x="0" y="33" width="5" height="1" fill="#c397ff"/>
+      <rect x="7" y="33" width="9" height="1" fill="#ffd080"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- 1. Room wall -->
+    <rect x="0" y="0" width="192" height="72" fill="#291933"/>
+    <g fill="#2e1b3b">
+      <rect x="12" y="0" width="1" height="64"/>
+      <rect x="24" y="0" width="1" height="64"/>
+      <rect x="36" y="0" width="1" height="64"/>
+      <rect x="48" y="0" width="1" height="64"/>
+      <rect x="60" y="0" width="1" height="64"/>
+      <rect x="72" y="0" width="1" height="64"/>
+      <rect x="84" y="0" width="1" height="64"/>
+      <rect x="96" y="0" width="1" height="64"/>
+      <rect x="108" y="0" width="1" height="64"/>
+      <rect x="120" y="0" width="1" height="64"/>
+      <rect x="132" y="0" width="1" height="64"/>
+      <rect x="144" y="0" width="1" height="64"/>
+      <rect x="156" y="0" width="1" height="64"/>
+      <rect x="168" y="0" width="1" height="64"/>
+      <rect x="180" y="0" width="1" height="64"/>
+    </g>
+    <!-- Soft warm wall bounce behind left lamp -->
+    <rect x="6" y="38" width="14" height="30" fill="#392145" opacity="0.6"/>
+    <rect x="10" y="42" width="10" height="24" fill="#4f2952" opacity="0.45"/>
+    <!-- Wall wainscot / dado rail -->
+    <rect x="0" y="64" width="192" height="1" fill="#3b224b"/>
+    <rect x="0" y="65" width="192" height="1" fill="#21122f"/>
+    <rect x="0" y="66" width="192" height="4" fill="#24142e"/>
+
+    <!-- 2. Panoramic window -->
+    <rect x="18" y="6" width="156" height="59" fill="#21122f"/>
+    <rect x="19" y="7" width="154" height="56" fill="#462558"/>
+    <rect x="19" y="7" width="154" height="1" fill="#5f3775"/>
+    <rect x="19" y="8" width="1" height="54" fill="#5f3775"/>
+    <rect x="20" y="8" width="152" height="54" fill="#2c163c"/>
+
+    <!-- Window glass scene -->
+    <g clip-path="url(#win-clip)">
+      <!-- Stepped violet dusk sky bands -->
+      <rect x="21" y="9" width="150" height="9" fill="#211038"/>
+      <rect x="21" y="18" width="150" height="9" fill="#341854"/>
+      <rect x="21" y="27" width="150" height="9" fill="#51236e"/>
+      <rect x="21" y="36" width="150" height="7" fill="#79358a"/>
+      <rect x="21" y="43" width="150" height="6" fill="#ac4e96"/>
+      <rect x="21" y="49" width="150" height="5" fill="#df7990"/>
+      <rect x="21" y="54" width="150" height="8" fill="#ffad82"/>
+      <rect x="21" y="59" width="150" height="3" fill="#ffd080"/>
+
+      <!-- Crisp 1px pixel-dithered transitions between sky bands -->
+      <g fill="#341854">
+        <rect x="23" y="17" width="2" height="1"/><rect x="31" y="17" width="1" height="1"/>
+        <rect x="49" y="17" width="2" height="1"/><rect x="57" y="17" width="2" height="1"/>
+        <rect x="134" y="17" width="2" height="1"/><rect x="151" y="17" width="2" height="1"/>
+        <rect x="163" y="17" width="2" height="1"/>
+      </g>
+      <g fill="#51236e">
+        <rect x="25" y="26" width="2" height="1"/><rect x="41" y="26" width="2" height="1"/>
+        <rect x="53" y="26" width="2" height="1"/><rect x="77" y="26" width="2" height="1"/>
+        <rect x="98" y="26" width="2" height="1"/><rect x="119" y="26" width="2" height="1"/>
+        <rect x="139" y="26" width="2" height="1"/><rect x="156" y="26" width="2" height="1"/>
+      </g>
+      <g fill="#79358a">
+        <rect x="22" y="35" width="2" height="1"/><rect x="36" y="35" width="2" height="1"/>
+        <rect x="58" y="35" width="2" height="1"/><rect x="85" y="35" width="2" height="1"/>
+        <rect x="111" y="35" width="2" height="1"/><rect x="131" y="35" width="2" height="1"/>
+        <rect x="152" y="35" width="2" height="1"/><rect x="166" y="35" width="2" height="1"/>
+      </g>
+
+      <!-- Moon halo and pixel moon disc centered at (31, 19) -->
+      <rect x="24" y="12" width="15" height="15" fill="#d8afff" opacity="0.13"/>
+      <rect x="26" y="14" width="11" height="11" fill="#d8afff" opacity="0.22"/>
+      <!-- Moon disc r=4 -->
+      <rect x="29" y="15" width="5" height="9" fill="#e4c4f4"/>
+      <rect x="28" y="16" width="7" height="7" fill="#e4c4f4"/>
+      <rect x="27" y="17" width="9" height="5" fill="#e4c4f4"/>
+      <rect x="29" y="15" width="4" height="8" fill="#fff4da"/>
+      <rect x="28" y="16" width="6" height="6" fill="#fff4da"/>
+      <rect x="27" y="17" width="7" height="4" fill="#fff4da"/>
+      <rect x="32" y="17" width="1" height="1" fill="#cfb0dd"/>
+      <rect x="29" y="20" width="2" height="1" fill="#cfb0dd"/>
+
+      <!-- Twinkling stars clear of Phước An -->
+      <g fill="#fff3da">
+        <rect class="star-1" x="24" y="11" width="1" height="1"/>
+        <rect class="star-2" x="40" y="12" width="1" height="1"/>
+        <rect class="star-3" x="49" y="13" width="1" height="1"/>
+        <rect class="star-1" x="56" y="21" width="1" height="1"/>
+        <rect class="star-2" x="137" y="12" width="1" height="1"/>
+        <rect class="star-1" x="152" y="11" width="1" height="1"/>
+        <rect class="star-3" x="163" y="15" width="1" height="1"/>
+        <rect class="star-2" x="158" y="22" width="1" height="1"/>
+      </g>
+      <g fill="#e8d4ff">
+        <rect class="star-3" x="39" y="24" width="1" height="1"/>
+        <rect class="star-1" x="142" y="21" width="1" height="1"/>
+        <rect class="star-3" x="166" y="25" width="1" height="1"/>
+      </g>
+
+      <!-- Dusk clouds across y=31..46 -->
+      <g fill="#73377a">
+        <rect x="22" y="33" width="15" height="2"/>
+        <rect x="25" y="31" width="8" height="2"/>
+        <rect x="48" y="32" width="18" height="2"/>
+        <rect x="52" y="30" width="10" height="2"/>
+        <rect x="130" y="32" width="14" height="2"/>
+        <rect x="150" y="31" width="18" height="2"/>
+        <rect x="155" y="29" width="9" height="2"/>
+      </g>
+      <g fill="#a35293">
+        <rect x="23" y="34" width="13" height="2"/>
+        <rect x="50" y="33" width="15" height="2"/>
+        <rect x="132" y="33" width="12" height="2"/>
+        <rect x="152" y="32" width="15" height="2"/>
+      </g>
+      <g fill="#d47a96">
+        <rect x="26" y="35" width="9" height="1"/>
+        <rect x="53" y="34" width="11" height="1"/>
+        <rect x="154" y="33" width="11" height="1"/>
+      </g>
+      <g fill="#f5a796">
+        <rect x="28" y="39" width="13" height="1"/>
+        <rect x="57" y="38" width="12" height="1"/>
+        <rect x="132" y="37" width="11" height="1"/>
+        <rect x="153" y="38" width="14" height="1"/>
+      </g>
+
+      <!-- Far skyline silhouettes -->
+      <g fill="#652f78">
+        <rect x="21" y="45" width="8" height="17"/>
+        <rect x="33" y="43" width="10" height="19"/>
+        <rect x="47" y="46" width="9" height="16"/>
+        <rect x="60" y="44" width="11" height="18"/>
+        <rect x="122" y="45" width="10" height="17"/>
+        <rect x="135" y="42" width="9" height="20"/>
+        <rect x="148" y="44" width="10" height="18"/>
+        <rect x="161" y="45" width="10" height="17"/>
+      </g>
+      <g fill="#562768">
+        <rect x="27" y="47" width="8" height="15"/>
+        <rect x="40" y="46" width="9" height="16"/>
+        <rect x="54" y="45" width="8" height="17"/>
+        <rect x="128" y="46" width="9" height="16"/>
+        <rect x="143" y="46" width="8" height="16"/>
+        <rect x="156" y="47" width="8" height="15"/>
+      </g>
+
+      <!-- Mid/near skyline towers -->
+      <!-- Left pane towers -->
+      <rect x="21" y="48" width="7" height="14" fill="#3d1e57"/>
+      <rect x="21" y="48" width="1" height="14" fill="#b466a8"/>
+      <rect x="28" y="44" width="8" height="18" fill="#301649"/>
+      <rect x="30" y="42" width="4" height="2" fill="#301649"/>
+      <rect x="28" y="44" width="1" height="18" fill="#b466a8"/>
+      <rect x="36" y="41" width="7" height="21" fill="#492466"/>
+      <rect x="38" y="37" width="1" height="4" fill="#492466"/>
+      <rect x="38" y="37" width="1" height="1" fill="#ffad91"/>
+      <rect x="36" y="41" width="1" height="21" fill="#b466a8"/>
+
+      <!-- Center pane towers flanking monitor -->
+      <rect x="46" y="47" width="9" height="15" fill="#3d1e57"/>
+      <rect x="46" y="47" width="1" height="15" fill="#b466a8"/>
+      <rect x="55" y="43" width="9" height="19" fill="#301649"/>
+      <rect x="57" y="41" width="5" height="2" fill="#301649"/>
+      <rect x="55" y="43" width="1" height="19" fill="#b466a8"/>
+      <rect x="64" y="49" width="4" height="13" fill="#492466"/>
+
+      <rect x="124" y="48" width="7" height="14" fill="#492466"/>
+      <rect x="124" y="48" width="1" height="14" fill="#b466a8"/>
+      <rect x="131" y="42" width="6" height="20" fill="#3d1e57"/>
+      <rect x="131" y="42" width="1" height="20" fill="#b466a8"/>
+      <!-- Landmark spire tower in center-right -->
+      <rect x="136" y="39" width="7" height="23" fill="#301649"/>
+      <rect x="137" y="37" width="5" height="2" fill="#301649"/>
+      <rect x="139" y="33" width="1" height="4" fill="#301649"/>
+      <rect x="139" y="33" width="1" height="1" fill="#ffad91"/>
+      <rect x="136" y="39" width="1" height="23" fill="#b466a8"/>
+      <rect x="143" y="49" width="3" height="13" fill="#492466"/>
+
+      <!-- Right pane towers -->
+      <rect x="148" y="45" width="7" height="17" fill="#3d1e57"/>
+      <rect x="148" y="45" width="1" height="17" fill="#b466a8"/>
+      <rect x="155" y="42" width="8" height="20" fill="#301649"/>
+      <rect x="157" y="40" width="4" height="2" fill="#301649"/>
+      <rect x="155" y="42" width="1" height="20" fill="#b466a8"/>
+      <rect x="163" y="47" width="8" height="15" fill="#492466"/>
+      <rect x="163" y="47" width="1" height="15" fill="#b466a8"/>
+
+      <!-- Lit city windows -->
+      <g fill="#ffd080">
+        <rect x="23" y="51" width="2" height="1"/><rect x="25" y="55" width="2" height="1"/>
+        <rect x="31" y="47" width="2" height="1"/><rect x="33" y="53" width="2" height="1"/>
+        <rect x="39" y="44" width="2" height="1"/><rect x="40" y="50" width="1" height="2"/>
+        <rect x="48" y="50" width="2" height="1"/><rect x="51" y="56" width="2" height="1"/>
+        <rect x="58" y="46" width="2" height="1"/><rect x="60" y="52" width="2" height="1"/>
+        <rect x="126" y="51" width="2" height="1"/><rect x="133" y="46" width="2" height="1"/>
+        <rect x="138" y="42" width="2" height="1"/><rect x="140" y="49" width="2" height="1"/>
+        <rect x="150" y="48" width="2" height="1"/><rect x="158" y="45" width="2" height="1"/>
+        <rect x="160" y="52" width="2" height="1"/><rect x="166" y="50" width="2" height="1"/>
+      </g>
+      <g fill="#ffe59a">
+        <rect x="30" y="50" width="1" height="1"/><rect x="38" y="47" width="2" height="1"/>
+        <rect x="57" y="49" width="2" height="1"/><rect x="138" y="46" width="1" height="2"/>
+        <rect x="157" y="49" width="2" height="1"/><rect x="165" y="55" width="2" height="1"/>
+      </g>
+      <g fill="#ffab69">
+        <rect x="22" y="56" width="2" height="1"/><rect x="49" y="53" width="2" height="1"/>
+        <rect x="127" y="56" width="2" height="1"/><rect x="133" y="52" width="1" height="2"/>
+        <rect x="151" y="54" width="2" height="1"/>
+      </g>
+      <g fill="#f694a8">
+        <rect class="win-blink-1" x="32" y="57" width="2" height="1"/>
+        <rect x="59" y="56" width="2" height="1"/>
+        <rect class="win-blink-2" x="139" y="55" width="2" height="1"/>
+        <rect x="158" y="56" width="2" height="1"/>
+      </g>
+      <g fill="#c397ff">
+        <rect x="24" y="59" width="2" height="1"/>
+        <rect class="win-blink-2" x="41" y="57" width="1" height="2"/>
+        <rect x="61" y="48" width="1" height="2"/>
+        <rect class="win-blink-1" x="167" y="58" width="2" height="1"/>
+      </g>
+
+      <!-- Subtle glass corner glint ticks -->
+      <g fill="#e2c8ff" opacity="0.08">
+        <rect x="23" y="10" width="1" height="2"/>
+        <rect x="24" y="11" width="1" height="2"/>
+        <rect x="25" y="12" width="1" height="2"/>
+        <rect x="165" y="10" width="1" height="2"/>
+        <rect x="166" y="11" width="1" height="2"/>
+        <rect x="167" y="12" width="1" height="2"/>
+      </g>
+
+      <!-- Vertical window mullions -->
+      <rect x="44" y="9" width="2" height="53" fill="#21122f"/>
+      <rect x="44" y="9" width="1" height="53" fill="#4f2d66"/>
+      <rect x="146" y="9" width="2" height="53" fill="#21122f"/>
+      <rect x="146" y="9" width="1" height="53" fill="#4f2d66"/>
+    </g>
+
+    <!-- Window sill -->
+    <rect x="16" y="62" width="160" height="1" fill="#794b85"/>
+    <rect x="20" y="62" width="44" height="1" fill="#a96c78"/>
+    <rect x="16" y="63" width="160" height="2" fill="#4c295c"/>
+    <rect x="16" y="65" width="160" height="1" fill="#21122f"/>
+
+    <!-- 3. Pixel lettering: Phước An -->
+    <g fill="#21122f">
+      <use href="#name-shape" xlink:href="#name-shape" x="-1" y="-1"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="0" y="-1"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="1" y="-1"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="-1" y="0"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="1" y="0"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="-1" y="1"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="1" y="1"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="-1" y="2"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="0" y="2"/>
+      <use href="#name-shape" xlink:href="#name-shape" x="1" y="2"/>
+    </g>
+    <use href="#name-shape" xlink:href="#name-shape" y="1" fill="#ef884f"/>
+    <use href="#name-shape" xlink:href="#name-shape" fill="url(#name-grad)"/>
+
+    <!-- 4. Wooden desk & under-desk shadow -->
+    <rect x="2" y="68" width="188" height="1" fill="#21122f"/>
+    <!-- Tabletop base shaded right to left -->
+    <rect x="2" y="69" width="188" height="14" fill="#683044"/>
+    <rect x="135" y="69" width="55" height="14" fill="#54263c"/>
+    <rect x="64" y="69" width="60" height="14" fill="#823e49"/>
+    <rect x="2" y="69" width="64" height="14" fill="#a9554a"/>
+    <rect x="14" y="69" width="46" height="13" fill="#cc7751"/>
+    <rect x="24" y="70" width="32" height="9" fill="#eba163"/>
+    <!-- Subtle wood grain lines -->
+    <g fill="#421c33" opacity="0.45">
+      <rect x="10" y="72" width="12" height="1"/>
+      <rect x="52" y="79" width="18" height="1"/>
+      <rect x="122" y="73" width="16" height="1"/>
+      <rect x="155" y="79" width="22" height="1"/>
+      <rect x="174" y="72" width="10" height="1"/>
+    </g>
+    <!-- Soft violet monitor bounce on desk -->
+    <rect x="70" y="74" width="52" height="7" fill="#c397ff" opacity="0.1"/>
+    <!-- Front desk edge & lip -->
+    <rect x="2" y="83" width="188" height="1" fill="#9c4f53"/>
+    <rect x="6" y="83" width="58" height="1" fill="#e0895c"/>
+    <rect x="140" y="83" width="50" height="1" fill="#70354a"/>
+    <rect x="2" y="84" width="188" height="2" fill="#54263b"/>
+    <rect x="6" y="84" width="58" height="2" fill="#783a47"/>
+    <rect x="2" y="86" width="188" height="1" fill="#21122f"/>
+    <!-- Under-desk space + side legs/drawers -->
+    <rect x="0" y="87" width="192" height="9" fill="#1d0f2b"/>
+    <rect x="6" y="87" width="18" height="9" fill="#361a36"/>
+    <rect x="7" y="88" width="16" height="1" fill="#4d2746"/>
+    <rect x="167" y="87" width="18" height="9" fill="#361a36"/>
+    <rect x="168" y="88" width="16" height="1" fill="#4d2746"/>
+    <rect x="175" y="90" width="4" height="1" fill="#ffd080"/>
+
+    <!-- 5. Desk lamp (left) -->
+    <!-- Warm light cone -->
+    <g class="lamp-glow">
+      <g fill="#ffd080" opacity="0.09">
+        <rect x="35" y="51" width="17" height="4"/>
+        <rect x="33" y="55" width="22" height="5"/>
+        <rect x="30" y="60" width="28" height="5"/>
+        <rect x="27" y="65" width="34" height="5"/>
+        <rect x="24" y="70" width="39" height="5"/>
+        <rect x="22" y="75" width="42" height="3"/>
+      </g>
+      <g fill="#ffe59a" opacity="0.09">
+        <rect x="38" y="51" width="11" height="5"/>
+        <rect x="36" y="56" width="15" height="6"/>
+        <rect x="34" y="62" width="20" height="6"/>
+        <rect x="32" y="68" width="24" height="6"/>
+        <rect x="30" y="74" width="28" height="3"/>
+      </g>
+    </g>
+    <!-- Lamp base -->
+    <rect x="19" y="77" width="18" height="1" fill="#3b1a34"/>
+    <rect x="20" y="73" width="17" height="4" fill="#21122f"/>
+    <rect x="23" y="73" width="11" height="1" fill="#684585"/>
+    <rect x="21" y="74" width="15" height="2" fill="#493160"/>
+    <rect x="21" y="74" width="15" height="1" fill="#7a5596"/>
+    <rect x="32" y="74" width="2" height="1" fill="#ffd080"/>
+    <!-- Lower articulated arm -->
+    <g fill="#21122f">
+      <rect x="26" y="71" width="3" height="2"/>
+      <rect x="25" y="69" width="3" height="2"/>
+      <rect x="24" y="67" width="3" height="2"/>
+      <rect x="23" y="65" width="3" height="2"/>
+      <rect x="22" y="63" width="3" height="2"/>
+      <rect x="21" y="61" width="3" height="2"/>
+      <rect x="20" y="58" width="3" height="3"/>
+    </g>
+    <g fill="#684585">
+      <rect x="27" y="71" width="1" height="2"/>
+      <rect x="26" y="69" width="1" height="2"/>
+      <rect x="25" y="67" width="1" height="2"/>
+      <rect x="24" y="65" width="1" height="2"/>
+      <rect x="23" y="63" width="1" height="2"/>
+      <rect x="22" y="61" width="1" height="2"/>
+      <rect x="21" y="58" width="1" height="3"/>
+    </g>
+    <!-- Elbow joint -->
+    <rect x="19" y="55" width="4" height="3" fill="#21122f"/>
+    <rect x="20" y="56" width="2" height="1" fill="#ffd080"/>
+    <!-- Upper articulated arm -->
+    <g fill="#21122f">
+      <rect x="22" y="53" width="2" height="2"/>
+      <rect x="24" y="51" width="3" height="2"/>
+      <rect x="27" y="49" width="3" height="2"/>
+      <rect x="30" y="47" width="3" height="2"/>
+      <rect x="33" y="45" width="3" height="2"/>
+      <rect x="36" y="43" width="2" height="2"/>
+    </g>
+    <g fill="#7a5596">
+      <rect x="22" y="53" width="2" height="1"/>
+      <rect x="24" y="51" width="3" height="1"/>
+      <rect x="27" y="49" width="3" height="1"/>
+      <rect x="30" y="47" width="3" height="1"/>
+      <rect x="33" y="45" width="3" height="1"/>
+      <rect x="36" y="43" width="2" height="1"/>
+    </g>
+    <!-- Conical lamp shade -->
+    <rect x="37" y="41" width="6" height="2" fill="#21122f"/>
+    <rect x="38" y="41" width="4" height="1" fill="#ffd080"/>
+    <rect x="36" y="43" width="8" height="1" fill="#21122f"/>
+    <rect x="36" y="44" width="10" height="1" fill="#21122f"/>
+    <rect x="35" y="45" width="12" height="1" fill="#21122f"/>
+    <rect x="35" y="46" width="13" height="1" fill="#21122f"/>
+    <rect x="34" y="47" width="15" height="1" fill="#21122f"/>
+    <rect x="34" y="48" width="16" height="1" fill="#21122f"/>
+    <rect x="34" y="49" width="17" height="1" fill="#21122f"/>
+    <!-- Shade fill & highlights -->
+    <rect x="37" y="42" width="6" height="1" fill="#493160"/>
+    <rect x="37" y="43" width="6" height="1" fill="#7a5199"/>
+    <rect x="37" y="44" width="8" height="1" fill="#684585"/>
+    <rect x="42" y="44" width="3" height="1" fill="#7a5199"/>
+    <rect x="36" y="45" width="11" height="1" fill="#5c3b78"/>
+    <rect x="43" y="45" width="4" height="1" fill="#7a5199"/>
+    <rect x="36" y="46" width="12" height="1" fill="#4c2d66"/>
+    <rect x="44" y="46" width="4" height="1" fill="#7a5199"/>
+    <rect x="35" y="47" width="14" height="1" fill="#4c2d66"/>
+    <rect x="45" y="47" width="4" height="1" fill="#684585"/>
+    <rect x="35" y="48" width="15" height="1" fill="#3b224f"/>
+    <rect x="46" y="48" width="4" height="1" fill="#5c3b78"/>
+    <!-- Glowing inner shade & bulb -->
+    <rect x="35" y="49" width="15" height="1" fill="#ffbe5c"/>
+    <rect x="35" y="50" width="15" height="1" fill="#ffbe5c"/>
+    <rect x="37" y="50" width="11" height="1" fill="#ffe59a"/>
+    <rect x="40" y="50" width="5" height="1" fill="#fff6cf"/>
+    <rect x="39" y="51" width="7" height="1" fill="#ffe59a"/>
+    <rect x="41" y="51" width="3" height="1" fill="#fff6cf"/>
+
+    <!-- 6. Monitor & scrolling code (center) -->
+    <!-- Stand shadow & base -->
+    <rect x="81" y="74" width="29" height="1" fill="#421d33"/>
+    <rect x="83" y="71" width="25" height="3" fill="#21122f"/>
+    <rect x="84" y="71" width="23" height="1" fill="#5c3b78"/>
+    <rect x="84" y="72" width="23" height="1" fill="#3a234e"/>
+    <rect x="91" y="68" width="10" height="3" fill="#21122f"/>
+    <rect x="92" y="68" width="8" height="3" fill="#3a234e"/>
+    <rect x="92" y="68" width="2" height="3" fill="#52356b"/>
+    <!-- Monitor chassis (pixel-notched corners) -->
+    <rect x="67" y="40" width="57" height="28" fill="#21122f"/>
+    <rect x="66" y="41" width="59" height="26" fill="#21122f"/>
+    <rect x="67" y="41" width="57" height="26" fill="#3a234e"/>
+    <rect x="67" y="41" width="57" height="1" fill="#5c3b78"/>
+    <rect x="67" y="41" width="1" height="26" fill="#734b8a"/>
+    <rect x="120" y="66" width="2" height="1" fill="#8ef2d4"/>
+    <!-- Screen interior -->
+    <rect x="69" y="43" width="53" height="22" fill="#190e29"/>
+    <!-- Editor tab bar -->
+    <rect x="69" y="43" width="53" height="2" fill="#26163b"/>
+    <rect x="70" y="43" width="1" height="1" fill="#f46e88"/>
+    <rect x="72" y="43" width="1" height="1" fill="#ffd080"/>
+    <rect x="74" y="43" width="1" height="1" fill="#65edb9"/>
+    <rect x="77" y="43" width="12" height="2" fill="#382154"/>
+    <rect x="77" y="43" width="12" height="1" fill="#c397ff"/>
+    <!-- Gutter & status bar -->
+    <rect x="69" y="45" width="4" height="19" fill="#1f1233"/>
+    <g fill="#4c3369">
+      <rect x="70" y="47" width="2" height="1"/>
+      <rect x="70" y="50" width="2" height="1"/>
+      <rect x="70" y="53" width="2" height="1"/>
+      <rect x="70" y="56" width="2" height="1"/>
+      <rect x="70" y="59" width="2" height="1"/>
+      <rect x="70" y="62" width="2" height="1"/>
+    </g>
+    <rect x="69" y="64" width="53" height="1" fill="#2d1a47"/>
+    <rect x="69" y="64" width="7" height="1" fill="#c397ff"/>
+    <rect x="118" y="64" width="2" height="1" fill="#ffd080"/>
+    <!-- Clipped slowly scrolling code -->
+    <g clip-path="url(#code-clip)">
+      <g class="code-scroll">
+        <use href="#code-block" xlink:href="#code-block" x="74" y="46"/>
+        <use href="#code-block" xlink:href="#code-block" x="74" y="82"/>
+      </g>
+    </g>
+
+    <!-- 7. Compact keyboard (foreground center) -->
+    <rect x="73" y="81" width="46" height="1" fill="#3b1a34"/>
+    <rect x="74" y="75" width="44" height="6" fill="#21122f"/>
+    <rect x="75" y="75" width="42" height="1" fill="#52356b"/>
+    <rect x="75" y="76" width="42" height="4" fill="#382148"/>
+    <!-- Keycaps row 1 -->
+    <rect x="76" y="76" width="2" height="1" fill="#ffd080"/>
+    <g fill="#6d4e8a">
+      <rect x="79" y="76" width="2" height="1"/><rect x="82" y="76" width="2" height="1"/>
+      <rect x="109" y="76" width="2" height="1"/><rect x="112" y="76" width="3" height="1"/>
+    </g>
+    <g fill="#9676b2">
+      <rect x="85" y="76" width="2" height="1"/><rect x="88" y="76" width="2" height="1"/>
+      <rect x="91" y="76" width="2" height="1"/><rect x="94" y="76" width="2" height="1"/>
+      <rect x="97" y="76" width="2" height="1"/><rect x="100" y="76" width="2" height="1"/>
+      <rect x="103" y="76" width="2" height="1"/><rect x="106" y="76" width="2" height="1"/>
+    </g>
+    <!-- Keycaps row 2 -->
+    <g fill="#6d4e8a">
+      <rect x="76" y="78" width="3" height="1"/><rect x="80" y="78" width="2" height="1"/>
+      <rect x="107" y="78" width="2" height="1"/><rect x="110" y="78" width="1" height="1"/>
+    </g>
+    <g fill="#9676b2">
+      <rect x="83" y="78" width="2" height="1"/><rect x="86" y="78" width="2" height="1"/>
+      <rect x="89" y="78" width="2" height="1"/><rect x="92" y="78" width="2" height="1"/>
+      <rect x="95" y="78" width="2" height="1"/><rect x="98" y="78" width="2" height="1"/>
+      <rect x="101" y="78" width="2" height="1"/><rect x="104" y="78" width="2" height="1"/>
+    </g>
+    <rect x="112" y="78" width="3" height="1" fill="#ef884f"/>
+    <!-- Keycaps row 3 (spacebar) -->
+    <g fill="#6d4e8a">
+      <rect x="76" y="79" width="2" height="1"/><rect x="79" y="79" width="2" height="1"/>
+      <rect x="82" y="79" width="3" height="1"/><rect x="104" y="79" width="3" height="1"/>
+      <rect x="108" y="79" width="2" height="1"/><rect x="111" y="79" width="4" height="1"/>
+    </g>
+    <rect x="86" y="79" width="17" height="1" fill="#8767a6"/>
+
+    <!-- 8. Ceramic cup & rising steam (right) -->
+    <!-- Coaster -->
+    <rect x="134" y="78" width="19" height="1" fill="#331630"/>
+    <rect x="135" y="76" width="17" height="2" fill="#21122f"/>
+    <rect x="136" y="76" width="15" height="1" fill="#6e4e8a"/>
+    <rect x="136" y="77" width="15" height="1" fill="#493160"/>
+    <!-- Mug handle -->
+    <rect x="150" y="66" width="3" height="8" fill="#21122f"/>
+    <rect x="153" y="67" width="1" height="6" fill="#21122f"/>
+    <rect x="150" y="67" width="2" height="6" fill="#c9b0cf"/>
+    <rect x="150" y="68" width="1" height="4" fill="#21122f"/>
+    <!-- Mug body -->
+    <rect x="136" y="63" width="14" height="14" fill="#21122f"/>
+    <rect x="137" y="76" width="12" height="1" fill="#21122f"/>
+    <rect x="137" y="64" width="12" height="12" fill="#f3dfb8"/>
+    <rect x="137" y="64" width="4" height="12" fill="#fff6cf"/>
+    <rect x="146" y="64" width="3" height="12" fill="#c9b0cf"/>
+    <rect x="137" y="70" width="12" height="1" fill="#8b5ea8"/>
+    <!-- Coffee surface inside rim -->
+    <rect x="138" y="64" width="10" height="2" fill="#4f2535"/>
+    <rect x="139" y="64" width="4" height="1" fill="#c27850"/>
+    <rect x="137" y="63" width="12" height="1" fill="#fff6cf"/>
+    <!-- Rising steam wisps -->
+    <g clip-path="url(#steam-clip)">
+      <g class="steam-a">
+        <rect x="142" y="59" width="1" height="2" fill="#fff3da"/>
+        <rect x="141" y="57" width="1" height="2" fill="#fff3da"/>
+        <rect x="142" y="55" width="1" height="2" fill="#fff3da"/>
+        <rect x="143" y="54" width="1" height="1" fill="#fff3da"/>
+        <rect x="141" y="59" width="1" height="1" fill="#dfcbe6"/>
+      </g>
+      <g class="steam-b">
+        <rect x="145" y="58" width="1" height="2" fill="#fff3da"/>
+        <rect x="146" y="56" width="1" height="2" fill="#fff3da"/>
+        <rect x="145" y="54" width="1" height="2" fill="#fff3da"/>
+        <rect x="144" y="53" width="1" height="1" fill="#dfcbe6"/>
+      </g>
+      <g class="steam-c">
+        <rect x="140" y="58" width="1" height="2" fill="#fff3da"/>
+        <rect x="141" y="56" width="1" height="2" fill="#fff3da"/>
+        <rect x="142" y="54" width="1" height="2" fill="#fff3da"/>
+        <rect x="141" y="53" width="1" height="1" fill="#dfcbe6"/>
+      </g>
+    </g>
+
+    <!-- 9. Small potted succulent (far right) -->
+    <rect x="164" y="77" width="11" height="1" fill="#331630"/>
+    <!-- Terracotta pot -->
+    <rect x="165" y="71" width="10" height="6" fill="#21122f"/>
+    <rect x="164" y="70" width="12" height="2" fill="#21122f"/>
+    <rect x="166" y="72" width="8" height="4" fill="#b24e46"/>
+    <rect x="166" y="72" width="3" height="4" fill="#d97358"/>
+    <rect x="165" y="70" width="10" height="1" fill="#ff9952"/>
+    <rect x="165" y="71" width="10" height="1" fill="#d97358"/>
+    <!-- Succulent rosette -->
+    <rect x="164" y="65" width="12" height="5" fill="#21122f"/>
+    <rect x="166" y="63" width="8" height="7" fill="#21122f"/>
+    <rect x="163" y="66" width="14" height="3" fill="#21122f"/>
+    <rect x="165" y="66" width="10" height="4" fill="#276e68"/>
+    <rect x="167" y="64" width="6" height="6" fill="#3da178"/>
+    <rect x="164" y="67" width="3" height="2" fill="#3da178"/>
+    <rect x="173" y="67" width="3" height="2" fill="#3da178"/>
+    <rect x="168" y="64" width="4" height="2" fill="#76cf86"/>
+    <rect x="165" y="66" width="2" height="1" fill="#76cf86"/>
+    <rect x="173" y="66" width="2" height="1" fill="#76cf86"/>
+    <rect x="169" y="67" width="2" height="2" fill="#76cf86"/>
+
+    <!-- 10. Crisp pixel frame overlay for GitHub light/dark theme separation -->
+    <rect x="1" y="1" width="190" height="1" fill="#583673"/>
+    <rect x="1" y="2" width="1" height="92" fill="#583673"/>
+    <rect x="190" y="2" width="1" height="92" fill="#583673"/>
+    <rect x="1" y="94" width="190" height="1" fill="#371d4d"/>
+    <g fill="#21122f">
+      <rect x="1" y="0" width="190" height="1"/>
+      <rect x="1" y="95" width="190" height="1"/>
+      <rect x="0" y="1" width="1" height="94"/>
+      <rect x="191" y="1" width="1" height="94"/>
+      <rect x="1" y="1" width="1" height="1"/>
+      <rect x="190" y="1" width="1" height="1"/>
+      <rect x="1" y="94" width="1" height="1"/>
+      <rect x="190" y="94" width="1" height="1"/>
+    </g>
+  </g>
+</svg>
